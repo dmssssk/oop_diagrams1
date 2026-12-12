@@ -1,6 +1,6 @@
-## диаграмму классов
+## диаграмма классов
 
-schema.png
+![Схема классов](images/schema.png)
 
 В диаграмму включены 8 основных сущностей: Person, Author, Member, Book, BookCopy, Library, Loan, Reservation. Дополнительно показаны интерфейсы IIdentifiable, IFineCalculator и класс-реализация StandardFineCalculator — они нужны для демонстрации реализации интерфейса.
 
@@ -38,7 +38,7 @@ schema.png
 
 ## снимок состояния
 
-snapshot.png
+![Снимок состояния](images/snapshot.png)
 
 Снимок состояния сделан в момент после создания Loan и Reservation, но до library.RemoveBook(book) (условное «сейчас» — 2025-03-10). Книга B1 уже добавлена в библиотеку, копия INV-001 выдана читателю Alice, на книгу оформлена бронь, действующая до 2025-03-12.
 
